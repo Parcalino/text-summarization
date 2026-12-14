@@ -8,8 +8,10 @@ app_file: app.py
 pinned: false
 ---
 
-An English news text summarization demo using DistilBART (`sshleifer/distilbart-cnn-6-6`), a pretrained encoder-decoder model. The model is downloaded from Hugging Face on first launch unless `distilbart_model/` is included.
+# DistilBART ile Metin Özetleme
 
+An English news text summarization demo using DistilBART (`sshleifer/distilbart-cnn-6-6`), a pretrained encoder-decoder model. The model is downloaded from Hugging Face on first use; the large checkpoint is intentionally not stored in Git.
 
-The app downloads the public DistilBART checkpoint from Hugging Face on first use; the large local checkpoint is intentionally not stored in Git.
+## Streamlit uygulaması
 
+[Streamlit uygulamasını aç](https://text-summarization-mxbz5teep33twvpamqb463.streamlit.app/)
